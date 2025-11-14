@@ -1,0 +1,16 @@
+#about-view-info-icon
+{
+    width: 100px;
+    height: 100px;
+}
+
+.about-view-info
+{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
